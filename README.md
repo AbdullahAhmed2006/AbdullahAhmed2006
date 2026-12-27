@@ -19,24 +19,44 @@
 
 ## 🚀 Featured Work
 
-<div align="center">
-
-| 🧠 [Advanced NLP & Hybrid RAG Platform](https://github.com/AbdullahAhmed2006/advanced-nlp-rag-platform) | 🌐 [Nexus Gateway](https://github.com/AbdullahAhmed2006/NexusGateway) |
-|---|---|
-| Multilingual (English / Roman Urdu / Urdu) document intelligence. BM25 + dense embeddings, Reciprocal Rank Fusion, cited grounded answers, abstention, full evaluation suite. | FYP · Team Lead. Next.js workspace with verified sign-in, account security, PostgreSQL-backed chats, coding tasks routed to an approved Ollama model. |
-| `Python` `FastAPI` `Transformers` `RAG` | `Next.js` `TypeScript` `PostgreSQL` `Supabase` |
-
-| ✈️ [SkyWays](https://github.com/AbdullahAhmed2006/SkyWays) | 🌿 [Eco&Flora — plantapp](https://github.com/AbdullahAhmed2006/plantapp) |
-|---|---|
-| Fleet management & passenger ticketing — role-based access, QR boarding passes, operational logistics. | Plant-shop app with Firebase auth, curated catalog, search, cart → checkout. |
-| `Django REST` `JavaScript` | `Flutter` `Dart` `Firebase` |
-
-| ☕ [Coffee Shop App](https://github.com/AbdullahAhmed2006/coffeeshop_androidapp) | 🛒 [Snapshop](https://github.com/AbdullahAhmed2006/snapshop) |
-|---|---|
-| Coffee ordering — menu, cart, favorites, loyalty rewards, dark/light themes. | E-commerce storefront — products, checkout, management routes. |
-| `Flutter` `Provider` | `Next.js` `TypeScript` `shadcn/ui` |
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center"><strong>🧠 <a href="https://github.com/AbdullahAhmed2006/advanced-nlp-rag-platform">Advanced NLP &amp; Hybrid RAG Platform</a></strong></td>
+    <td width="50%" valign="top" align="center"><strong>🌐 <a href="https://github.com/AbdullahAhmed2006/NexusGateway">Nexus Gateway</a></strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">Multilingual (English / Roman Urdu / Urdu) document intelligence. BM25 + dense embeddings, Reciprocal Rank Fusion, cited grounded answers, abstention, full evaluation suite.</td>
+    <td width="50%" valign="top">FYP · Team Lead. Next.js workspace with verified sign-in, account security, PostgreSQL-backed chats, coding tasks routed to an approved Ollama model.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>Python</code> <code>FastAPI</code> <code>Transformers</code> <code>RAG</code></td>
+    <td width="50%" valign="top"><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Supabase</code></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><strong>✈️ <a href="https://github.com/AbdullahAhmed2006/SkyWays">SkyWays</a></strong></td>
+    <td width="50%" valign="top" align="center"><strong>🌿 <a href="https://github.com/AbdullahAhmed2006/plantapp">Eco&amp;Flora — plantapp</a></strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">Fleet management &amp; passenger ticketing — role-based access, QR boarding passes, operational logistics.</td>
+    <td width="50%" valign="top">Plant-shop app with Firebase auth, curated catalog, search, cart → checkout.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>Django REST</code> <code>JavaScript</code></td>
+    <td width="50%" valign="top"><code>Flutter</code> <code>Dart</code> <code>Firebase</code></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center"><strong>☕ <a href="https://github.com/AbdullahAhmed2006/coffeeshop_androidapp">Coffee Shop App</a></strong></td>
+    <td width="50%" valign="top" align="center"><strong>🛒 <a href="https://github.com/AbdullahAhmed2006/snapshop">Snapshop</a></strong></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">Coffee ordering — menu, cart, favorites, loyalty rewards, dark/light themes.</td>
+    <td width="50%" valign="top">E-commerce storefront — products, checkout, management routes.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><code>Flutter</code> <code>Provider</code></td>
+    <td width="50%" valign="top"><code>Next.js</code> <code>TypeScript</code> <code>shadcn/ui</code></td>
+  </tr>
+</table>
 
 ## 🧰 Tech Stack
 
