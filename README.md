@@ -69,6 +69,8 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahAhmed2006&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
 
+<img src="https://raw.githubusercontent.com/AbdullahAhmed2006/AbdullahAhmed2006/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
+
 </div>
 
 ---
