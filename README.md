@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f3a5f&height=190&section=header&text=Abdullah%20Ahmed&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20LLMs%20%26%20RAG%20%C2%B7%20Mobile%20Apps&descSize=16&descAlignY=56" alt="Header banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:161b22,100:1f3a5f&height=190&section=header&text=Abdullah%20Ahmed&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20LLMs%20and%20RAG%20%C2%B7%20Mobile%20Apps&descSize=16&descAlignY=56" alt="Header banner" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=660&lines=Full-Stack+Developer;Building+LLM+%26+RAG+systems;Mobile+apps+%C2%B7+Team+Lead" alt="Typing headline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=660&lines=Full-Stack+Developer;Building+LLM+and+RAG+systems;Mobile+apps+%C2%B7+Team+Lead" alt="Typing headline" />
 
 💻 Full-Stack Developer &nbsp;·&nbsp; 🧠 LLMs / RAG / Transformers &nbsp;·&nbsp; 📱 Mobile Apps &nbsp;·&nbsp; 🛠️ Python · Java · C++ · TypeScript
 
@@ -62,14 +62,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbdullahAhmed2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullahAhmed2006&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdullahAhmed2006&theme=tokyonight" alt="Profile details" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=AbdullahAhmed2006&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdullahAhmed2006&theme=tokyonight" alt="GitHub stats" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdullahAhmed2006&theme=tokyonight" alt="Top languages" height="165" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdullahAhmed2006&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
-
-<img src="https://raw.githubusercontent.com/AbdullahAhmed2006/AbdullahAhmed2006/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%" />
 
 </div>
 
